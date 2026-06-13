@@ -1,0 +1,10 @@
+title       = "fdb"
+baseURL     = "https://feedbooks-cli.tamnd.com/"
+description = "Browse free ebooks on Feedbooks"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/feedbooks-cli"
